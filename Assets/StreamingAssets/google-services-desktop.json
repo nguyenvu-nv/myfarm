@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "230276794621",
+    "firebase_url": "https://nongtrai2d-ff897-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "nongtrai2d-ff897",
+    "storage_bucket": "nongtrai2d-ff897.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:230276794621:android:cd96df37d6495ebb385694",
+        "android_client_info": {
+          "package_name": "com.game2d.nongtrai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9DCGVrOWzESYNSfYFsQSzaRxflBJ4PXE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
